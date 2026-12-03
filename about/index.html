@@ -1,0 +1,5 @@
+---
+layout: default
+title: About
+---
+{% assign p=site.data.profile %}<div class="pagehead"><div class="kicker">About</div><h1>My journey<span>.</span></h1><p class="lead">{{ p.headline | escape }}</p></div><div class="split"><div class="prose">{{ p.bio | markdownify }}<h2>Education</h2><p>{{ p.education | escape }}</p><h2>Interests</h2><div class="tags">{% for interest in p.interests %}<span>{{ interest | escape }}</span>{% endfor %}</div>{% if p.cv and p.cv != '' %}<p><a class="btn" href="{{ p.cv | relative_url | escape }}">Download CV</a></p>{% endif %}</div><div class="portrait">{% if p.portrait and p.portrait != '' %}<img src="{{ p.portrait | relative_url | escape }}" alt="Portrait of {{ p.name | escape }}">{% else %}<span>RM</span>{% endif %}</div></div>

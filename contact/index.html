@@ -1,0 +1,5 @@
+---
+layout: default
+title: Contact
+---
+{% assign p=site.data.profile %}<div class="pagehead"><div class="kicker">Connect</div><h1>Get in touch<span>.</span></h1><p class="lead">Engineering, collaboration or exchanging ideas.</p></div><div class="card contact"><h2>{{ p.name | escape }}</h2><p>{{ p.location | escape }}</p>{% if p.email and p.email != '' %}<p><a href="mailto:{{ p.email | escape }}">{{ p.email | escape }}</a></p>{% endif %}<div class="actions">{% if p.linkedin and p.linkedin != '' %}<a class="btn" href="{{ p.linkedin | escape }}">LinkedIn ↗</a>{% endif %}{% if p.github and p.github != '' %}<a class="btn" href="{{ p.github | escape }}">GitHub ↗</a>{% endif %}{% if p.youtube and p.youtube != '' %}<a class="btn" href="{{ p.youtube | escape }}">YouTube ↗</a>{% endif %}</div>{% if p.email == '' and p.linkedin == '' and p.github == '' and p.youtube == '' %}<p>Contact links will be added here.</p>{% endif %}</div>

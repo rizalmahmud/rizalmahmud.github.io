@@ -1,0 +1,24 @@
+title: Rizal Mahmud
+description: Personal website and engineering portfolio
+markdown: kramdown
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+  stories:
+    output: true
+    permalink: /blog/:name/
+defaults:
+- scope:
+    path: ''
+    type: projects
+  values:
+    layout: entry
+- scope:
+    path: ''
+    type: stories
+  values:
+    layout: entry
+exclude:
+- SETUP.txt
+- README.md

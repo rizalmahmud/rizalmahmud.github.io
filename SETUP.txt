@@ -1,0 +1,8 @@
+RIZAL MAHMUD — WEBSITE V2
+1. Extract the ZIP. Upload the CONTENTS, not the ZIP or enclosing folder, to the root of your existing GitHub Pages repository. Overwrite old index.html. Include .pages.yml (on macOS press Command+Shift+. to reveal hidden files). If the upload omits it, create a new file named .pages.yml at repository root and paste its contents. Ensure there is no .nojekyll file; remove it if present.
+2. Repository Settings > Pages > Deploy from a branch > main > / (root). Check Actions for the Jekyll deployment result.
+3. Go to https://app.pagescms.org/ and sign in with your GitHub account. Authorize Pages CMS for ONLY the website repository. Choose the main branch.
+4. Profile & website settings: select portrait, upload a photo, save. Add your bio, CV and public social links as desired.
+5. Engineering projects or Blog & travel stories: create a new entry, enter title, date, summary, cover image and body, then save. Use entry menu to edit/delete. Gallery: add or remove rows and save.
+6. Check the live site after GitHub deployment. Pages CMS saves to GitHub; changes are not instant. The editor is a separate secure application, not a password embedded in the public site. Public Git history retains previous versions of uploaded content; do not upload private documents or secrets.
+No real photo, projects, blog entries, public contact links or bachelor's degree have been included. The site uses GitHub's Jekyll build. Local full Jekyll compilation and CMS authorization have not been performed. If deployment fails, inspect the GitHub Actions log.
